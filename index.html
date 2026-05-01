@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Guild Form</title>
+</head>
+<body>
+    <section>
+        <h2>Join the Guild</h2>
+
+        <form>
+            <label for="name">Username:</label>
+            <input type="text" id="name" name="username" placeholder="Your username" required><br><br>
+
+            <label for="class">Chose your class:</label>
+            <select id="class" name="class">
+                <option>Warrior</option>
+                <option>Mage</option>
+                <option>Monk</option>
+                <option>Archer</option>
+                <option>Healer</option>
+            </select>
+
+            <h3>Choose your guild rank</h3>
+            <input type="checkbox" id="rank-e" name="rank" value="E">
+            <label for="rank-e">E Rank</label><br>
+
+            <input type="checkbox" id="rank-d" name="rank" value="D">
+            <label for="rank-d">D Rank</label><br>
+
+            <input type="checkbox" id="rank-c" name="rank" value="C">
+            <label for="rank-c">C Rank</label><br>
+
+            <input type="checkbox" id="rank-b" name="rank" value="B">
+            <label for="rank-b">B Rank</label><br>
+
+            <input type="checkbox" id="rank-a" name="rank" value="A">
+            <label for="rank-a">A Rank</label><br>
+
+            <input type="checkbox" id="rank-s" name="rank" value="S">
+            <label for="rank-s">S Rank</label><br>
+
+            <br>
+            <label for="weapon">Chose your weapon:</label>
+            <select id="weapon" name="weapon">
+                <option>Sword</option>
+                <option>Staff</option>
+                <option>Wand</option>
+                <option>Bow</option>
+                <option>Dagger</option>
+            </select>
+
+            <br><br>
+            <label for="mission">Mission preference:</label>
+            <input type="number" id="mission" name="mission" min="1" max="7"><br><br>
+
+            <label for="history">About your history:</label>
+            <textarea id="history" name="history" rows="4" placeholder="Describe your history"></textarea>
+        </form>
+    </section>
+</body>
+</html>
